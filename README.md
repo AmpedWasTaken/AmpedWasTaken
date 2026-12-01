@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  Developer & security researcher building tools around web security, reconnaissance, automation, and evidence-first validation.<br />
-  I like turning repetitive research into practical tooling — and breaking my own stuff before someone else does.
+  Software developer interested in application security, open-source tooling and automation.<br />
+  I build tools that make security testing a little less repetitive.
 </p>
 
 ---
@@ -24,87 +24,40 @@
 ### Currently building
 
 <p align="center">
-  <sub>Live GitHub metadata · click a card to open the public repository.</sub>
+  <a href="https://github.com/AmpedWasTaken/Overtake"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=overtake&amp;v=5" alt="Overtake repository card" width="100%" /></a>
+  <a href="https://github.com/AmpedWasTaken/Hijinx"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=hijinx&amp;v=5" alt="Hijinx repository card" width="100%" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/AmpedWasTaken/wcdscan">
-    <img src="https://ampedwastaken.dev/api/profile/currently-building?project=wcdscan&amp;v=4" alt="wcdscan" width="100%" />
-  </a>
-</p>
+### Recent activity
 
 <p align="center">
-  <a href="https://github.com/AmpedWasTaken/ReconX">
-    <img src="https://ampedwastaken.dev/api/profile/currently-building?project=reconx&amp;v=4" alt="ReconX" width="100%" />
-  </a>
+  <img src="https://ampedwastaken.dev/api/profile/currently-building?v=5" alt="Three most recently updated selected public repositories" width="100%" />
 </p>
 
+### Open-source projects
+
 <p align="center">
-  <a href="https://github.com/AmpedWasTaken/secure-shield">
-    <img src="https://ampedwastaken.dev/api/profile/currently-building?project=secure-shield&amp;v=4" alt="SecureShield" width="100%" />
-  </a>
+  <a href="https://github.com/AmpedWasTaken/wcdscan"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=wcdscan&amp;mode=compact&amp;v=5" alt="wcdscan repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/ReconX"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=reconx&amp;mode=compact&amp;v=5" alt="ReconX repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/Honeypot"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=honeypot&amp;mode=compact&amp;v=5" alt="Honeypot repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/secure-shield"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=secure-shield&amp;mode=compact&amp;v=5" alt="SecureShield repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/Sentinel-DSTAT"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=sentinel-dstat&amp;mode=compact&amp;v=5" alt="Sentinel-DSTAT repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/Anonymous-Auth-System"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=anonymous-auth&amp;mode=compact&amp;v=5" alt="Anonymous Auth repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/Fivem-Secure-IP-Addresses"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=fivem-secure-ip&amp;mode=compact&amp;v=5" alt="FiveM Secure IP repository card" width="49%" /></a>
 </p>
+
+<sub>Repository cards use live public GitHub metadata: primary language, stars, forks and last push. Recent activity is sorted automatically.</sub>
 
 ### Security research
 
-I focus on **authorized testing**, **responsible disclosure**, **reproducible findings**, and **evidence-first validation**.
-
-The goal is simple: find the signal, prove the chain, and leave behind something useful — whether that's a report, a proof, or an open-source tool.
-
-### Featured security projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/AmpedWasTaken/wcdscan">
-        <img src="https://ampedwastaken.dev/api/profile/currently-building?project=wcdscan&amp;mode=compact&amp;v=4" alt="wcdscan" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/AmpedWasTaken/ReconX">
-        <img src="https://ampedwastaken.dev/api/profile/currently-building?project=reconx&amp;mode=compact&amp;v=4" alt="ReconX" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/AmpedWasTaken/secure-shield">
-        <img src="https://ampedwastaken.dev/api/profile/currently-building?project=secure-shield&amp;mode=compact&amp;v=4" alt="SecureShield" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/AmpedWasTaken/Honeypot">
-        <img src="https://ampedwastaken.dev/api/profile/currently-building?project=honeypot&amp;mode=compact&amp;v=4" alt="Honeypot" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/AmpedWasTaken/Sentinel-DSTAT">
-        <img src="https://ampedwastaken.dev/api/profile/currently-building?project=sentinel-dstat&amp;mode=compact&amp;v=4" alt="Sentinel-DSTAT" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/AmpedWasTaken/Anonymous-Auth-System">
-        <img src="https://ampedwastaken.dev/api/profile/currently-building?project=anonymous-auth&amp;mode=compact&amp;v=4" alt="Anonymous Auth System" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" colspan="2">
-      <a href="https://github.com/AmpedWasTaken/Fivem-Secure-IP-Addresses">
-        <img src="https://ampedwastaken.dev/api/profile/currently-building?project=fivem-secure-ip&amp;mode=compact&amp;v=4" alt="FiveM Secure IP Addresses" width="49%" />
-      </a>
-    </td>
-  </tr>
-</table>
+My focus is authorized security testing, reproducible findings and responsible disclosure. Most of my projects start with something I wanted to understand or a problem I wanted to solve.
 
 <p align="center">
-  <sub>Web Security · AppSec · Recon · Automation · TypeScript · Go · Python · PHP</sub>
+  <sub>Application security · Reconnaissance · Security automation · Go · TypeScript · Python · PHP</sub>
 </p>
 
 ---
 
 <p align="center">
-  <strong>Research, tooling, and future disclosures → <a href="https://ampedwastaken.dev">ampedwastaken.dev</a></strong>
+  <a href="https://ampedwastaken.dev">ampedwastaken.dev</a> · <a href="https://ampedwastaken.dev/tools">Tools</a> · <a href="https://github.com/AmpedWasTaken?tab=repositories">All repositories</a>
 </p>
