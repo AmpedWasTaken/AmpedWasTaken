@@ -15,18 +15,19 @@
 </p>
 
 <p align="center">
-  Software developer interested in application security, open-source tooling and automation.<br />
-  I build tools that make security testing a little less repetitive.
+  I'm Tim, a software developer focused on application security, security research and open-source tooling.<br />
+  I build practical tools for reconnaissance, security testing and defensive engineering.
 </p>
 
 ---
 
 ### Currently building
 
-<p align="center">
-  <a href="https://github.com/AmpedWasTaken/Overtake"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=overtake&amp;v=5" alt="Overtake repository card" width="100%" /></a>
-  <a href="https://github.com/AmpedWasTaken/Hijinx"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=hijinx&amp;v=5" alt="Hijinx repository card" width="100%" /></a>
-</p>
+| Project | Focus |
+| --- | --- |
+| [Wallux](https://github.com/AmpedWasTaken/Wallux) | Linux firewall management and traffic monitoring (preview) |
+| [APIRadar](https://github.com/AmpedWasTaken/APIRadar) | API reconnaissance, source analysis and route inventory |
+| [Penter](https://penter.dev) | AI-assisted security workbench (in development) |
 
 ### Recent activity
 
@@ -34,19 +35,23 @@
   <img src="https://ampedwastaken.dev/api/profile/currently-building?v=5" alt="Three most recently updated selected public repositories" width="100%" />
 </p>
 
-### Open-source projects
+### Selected open-source projects
 
 <p align="center">
+  <a href="https://github.com/AmpedWasTaken/Hijinx"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=hijinx&amp;mode=compact&amp;v=5" alt="Hijinx repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/Overtake"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=overtake&amp;mode=compact&amp;v=5" alt="Overtake repository card" width="49%" /></a>
   <a href="https://github.com/AmpedWasTaken/wcdscan"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=wcdscan&amp;mode=compact&amp;v=5" alt="wcdscan repository card" width="49%" /></a>
+  <a href="https://github.com/AmpedWasTaken/secure-shield"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=secure-shield&amp;mode=compact&amp;v=5" alt="SecureShield repository card" width="49%" /></a>
   <a href="https://github.com/AmpedWasTaken/ReconX"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=reconx&amp;mode=compact&amp;v=5" alt="ReconX repository card" width="49%" /></a>
   <a href="https://github.com/AmpedWasTaken/Honeypot"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=honeypot&amp;mode=compact&amp;v=5" alt="Honeypot repository card" width="49%" /></a>
-  <a href="https://github.com/AmpedWasTaken/secure-shield"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=secure-shield&amp;mode=compact&amp;v=5" alt="SecureShield repository card" width="49%" /></a>
-  <a href="https://github.com/AmpedWasTaken/Sentinel-DSTAT"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=sentinel-dstat&amp;mode=compact&amp;v=5" alt="Sentinel-DSTAT repository card" width="49%" /></a>
-  <a href="https://github.com/AmpedWasTaken/Anonymous-Auth-System"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=anonymous-auth&amp;mode=compact&amp;v=5" alt="Anonymous Auth repository card" width="49%" /></a>
-  <a href="https://github.com/AmpedWasTaken/Fivem-Secure-IP-Addresses"><img src="https://ampedwastaken.dev/api/profile/currently-building?project=fivem-secure-ip&amp;mode=compact&amp;v=5" alt="FiveM Secure IP repository card" width="49%" /></a>
 </p>
 
 <sub>Repository cards use live public GitHub metadata: primary language, stars, forks and last push. Recent activity is sorted automatically.</sub>
+
+### Other security projects
+
+- [Sentinel V5](https://sentinel.ampedwastaken.dev): modular SSH workspaces, authentication and access control.
+- [ShieldPass](https://shieldpass-verify.vercel.app/docs): adaptive human verification and bot mitigation.
 
 ### Security research
 
