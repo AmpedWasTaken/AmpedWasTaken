@@ -48,11 +48,6 @@
 
 <sub>Repository cards use live public GitHub metadata: primary language, stars, forks and last push. Recent activity is sorted automatically.</sub>
 
-### Other security projects
-
-- [Sentinel V5](https://sentinel.ampedwastaken.dev): modular SSH workspaces, authentication and access control.
-- [ShieldPass](https://shieldpass-verify.vercel.app/docs): adaptive human verification and bot mitigation.
-
 ### Security research
 
 My focus is authorized security testing, reproducible findings and responsible disclosure. Most of my projects start with something I wanted to understand or a problem I wanted to solve.
